@@ -12,3 +12,5 @@ Nesta seção, podemos incluir textos, imagens, vídeos ou qualquer outro tipo d
 - Item 1
 - Item 2
 - Item 3
+
+[click here](https://github.com/lastbit-org/app-movie-recommender-dev)
